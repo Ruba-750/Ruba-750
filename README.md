@@ -33,8 +33,8 @@ and projects I contributed to.
 | Project | Description | Technologies |
 |---|---|---|
 | [Algorithms and Data Structures](https://github.com/Ruba-750/API_project) | Highway route planning with time and space complexity constraints. | C, Algorithms, Data Structures |
-| [Codex Naturalis](https://github.com/mariaconcetta03/ing-sw-2024-santagata-rubagotti-raimondi-polizzi) | Multiplayer game with client-server architecture, GUI and TUI. | Java, TCP, RMI |
-| [Digital Logic Design](https://github.com/Ruba-750/progetto_di_reti_logiche) | Design and verification of a digital hardware component for sequence processing. | VHDL, Vivado |
+| [Software engineering 1 - Codex Naturalis](https://github.com/mariaconcetta03/ing-sw-2024-santagata-rubagotti-raimondi-polizzi) | Multiplayer game with client-server architecture, GUI and TUI. | Java, TCP, RMI |
+| [Digital Logic Circuits](https://github.com/Ruba-750/progetto_di_reti_logiche) | Design and verification of a digital hardware component for sequence processing. | VHDL, Vivado |
 | [Web Technologies](https://github.com/mariaconcetta03/tiw_project) | Full-stack document and folder management web application. | Java, HTML, CSS, MySQL |
 | [Web Technologies – JavaScript Version](https://github.com/mariaconcetta03/tiw_project_JS) | Interactive document management application with asynchronous communication. | JavaScript, AJAX, Java, MySQL |
 | [Human-Computer Interaction](https://github.com/MariaRitaSartini/StudentCare_Network) | User interface design focused on usability and user experience. | HCI, UI/UX |
