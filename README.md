@@ -1,4 +1,4 @@
-# Hi, I'm Andrea Rubagotti
+# Hi, I'm Andrea Rubagotti 👨🏻‍💻
 
 ## About me
 
