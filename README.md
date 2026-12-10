@@ -37,7 +37,7 @@ and projects I contributed to.
 | [Digital Logic Circuits](https://github.com/Ruba-750/progetto_di_reti_logiche) | Design and verification of a digital hardware component for sequence processing. | VHDL, Vivado |
 | [Web Technologies](https://github.com/mariaconcetta03/tiw_project) | Full-stack document and folder management web application. | Java, HTML, CSS, MySQL |
 | [Web Technologies – JavaScript Version](https://github.com/mariaconcetta03/tiw_project_JS) | Interactive document management application with asynchronous communication. | JavaScript, AJAX, Java, MySQL |
-| [Human-Computer Interaction](https://github.com/MariaRitaSartini/StudentCare_Network) | User interface design focused on usability and user experience. | HCI, UI/UX |
+| [Human-Computer Interaction](https://github.com/MariaRitaSartini/StudentCare_Network) | User interface design focused on usability and user experience. | UI/UX, Figma |
 
 ## Languages
 
